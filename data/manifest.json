@@ -37,13 +37,18 @@
      "retrieved_utc": "2026-12-17T10:57:44Z",
      "sha256": "72dd3202cf49c1e10cdd80bce2e29bfd1a1721bb1bc920fe93368933212f686e",
      "bytes": 3442519
+    },
+    {
+     "retrieved_utc": "2026-12-18T10:32:57Z",
+     "sha256": "849b4873b8ea9f56634367a2bb7a1126d487b76041b39f5d3967753276827a51",
+     "bytes": 3442589
     }
    ],
-   "last_check_utc": "2026-12-17T10:57:41Z",
+   "last_check_utc": "2026-12-18T10:32:52Z",
    "status": "обновлён",
-   "sha256": "72dd3202cf49c1e10cdd80bce2e29bfd1a1721bb1bc920fe93368933212f686e",
-   "bytes": 3442519,
-   "retrieved_utc": "2026-12-17T10:57:44Z",
+   "sha256": "849b4873b8ea9f56634367a2bb7a1126d487b76041b39f5d3967753276827a51",
+   "bytes": 3442589,
+   "retrieved_utc": "2026-12-18T10:32:57Z",
    "etag": null,
    "last_modified": null
   },
@@ -74,13 +79,18 @@
      "retrieved_utc": "2026-12-03T03:49:35Z",
      "sha256": "aca2aea4f25fefc9e0467c6f929497cacedb56d93e9aa30afbfe718bdc907924",
      "bytes": 925015
+    },
+    {
+     "retrieved_utc": "2026-12-18T10:32:59Z",
+     "sha256": "7edee33a62ac0f16d3f8d2f30250c773d63a76c444f9d0f650fc4556ad6bf1f3",
+     "bytes": 925490
     }
    ],
-   "last_check_utc": "2026-12-17T10:57:44Z",
-   "status": "без изменений (тот же SHA-256)",
-   "sha256": "aca2aea4f25fefc9e0467c6f929497cacedb56d93e9aa30afbfe718bdc907924",
-   "bytes": 925015,
-   "retrieved_utc": "2026-12-03T03:49:35Z",
+   "last_check_utc": "2026-12-18T10:32:57Z",
+   "status": "обновлён",
+   "sha256": "7edee33a62ac0f16d3f8d2f30250c773d63a76c444f9d0f650fc4556ad6bf1f3",
+   "bytes": 925490,
+   "retrieved_utc": "2026-12-18T10:32:59Z",
    "etag": null,
    "last_modified": null
   },
@@ -143,8 +153,8 @@
      "bytes": 26120713
     }
    ],
-   "last_check_utc": "2026-12-17T10:57:45Z",
-   "status": "обновлён",
+   "last_check_utc": "2026-12-18T10:32:59Z",
+   "status": "без изменений (тот же SHA-256)",
    "sha256": "ff28f32a66263bf7631fed29f79f64ae555f6f69297affb557343715b9615270",
    "bytes": 26120713,
    "retrieved_utc": "2026-12-17T10:58:04Z",
@@ -160,7 +170,7 @@
      "bytes": 15790880
     }
    ],
-   "last_check_utc": "2026-12-17T10:58:04Z",
+   "last_check_utc": "2026-12-18T10:33:33Z",
    "status": "без изменений (тот же SHA-256)",
    "sha256": "70e3424930418a1ae01b8a3101a549fdafc48fb5e84f25619ec1b95c5c466148",
    "bytes": 15790880,
@@ -240,13 +250,18 @@
      "retrieved_utc": "2026-12-16T15:25:52Z",
      "sha256": "434915a53d5be1e95c8519ad82e708a6fda8e5613d574f657342fa6995593c5d",
      "bytes": 8391378
+    },
+    {
+     "retrieved_utc": "2026-12-18T10:34:04Z",
+     "sha256": "4acc270dfb7ac8ea4bdd347bb4561d979b42ad06a0822382608b25f54feb7fa6",
+     "bytes": 8395708
     }
    ],
-   "last_check_utc": "2026-12-17T10:58:14Z",
-   "status": "без изменений (тот же SHA-256)",
-   "sha256": "434915a53d5be1e95c8519ad82e708a6fda8e5613d574f657342fa6995593c5d",
-   "bytes": 8391378,
-   "retrieved_utc": "2026-12-16T15:25:52Z",
+   "last_check_utc": "2026-12-18T10:33:53Z",
+   "status": "обновлён",
+   "sha256": "4acc270dfb7ac8ea4bdd347bb4561d979b42ad06a0822382608b25f54feb7fa6",
+   "bytes": 8395708,
+   "retrieved_utc": "2026-12-18T10:34:04Z",
    "etag": null,
    "last_modified": null
   },
@@ -272,13 +287,18 @@
      "retrieved_utc": "2026-12-11T20:53:19Z",
      "sha256": "3696119e68dec6f00611b12fe55b690c3612e89cc5881c2b9cd69e8764784c21",
      "bytes": 23426804
+    },
+    {
+     "retrieved_utc": "2026-12-18T10:34:33Z",
+     "sha256": "bd6724bf09a5c40a9a05e47ddd6b328bd6773caf7ca0dac38d07c22e50b4f99c",
+     "bytes": 23425467
     }
    ],
-   "last_check_utc": "2026-12-17T10:58:20Z",
-   "status": "без изменений (тот же SHA-256)",
-   "sha256": "3696119e68dec6f00611b12fe55b690c3612e89cc5881c2b9cd69e8764784c21",
-   "bytes": 23426804,
-   "retrieved_utc": "2026-12-11T20:53:19Z",
+   "last_check_utc": "2026-12-18T10:34:04Z",
+   "status": "обновлён",
+   "sha256": "bd6724bf09a5c40a9a05e47ddd6b328bd6773caf7ca0dac38d07c22e50b4f99c",
+   "bytes": 23425467,
+   "retrieved_utc": "2026-12-18T10:34:33Z",
    "etag": null,
    "last_modified": null
   },
@@ -289,15 +309,20 @@
      "retrieved_utc": "2026-11-18T16:52:01Z",
      "sha256": "aaba155e85ab82bf5df678d455b7c32bddba21b03f92f03ed33c4ac3c7c70ac1",
      "bytes": 11138
+    },
+    {
+     "retrieved_utc": "2026-12-18T10:35:21Z",
+     "sha256": "6459c551b25aa7d201105c54338cbc8005988bcf89dbaffe208f949536065696",
+     "bytes": 11140
     }
    ],
-   "last_check_utc": "2026-12-17T10:58:37Z",
-   "status": "без изменений (тот же SHA-256)",
-   "sha256": "aaba155e85ab82bf5df678d455b7c32bddba21b03f92f03ed33c4ac3c7c70ac1",
-   "bytes": 11138,
-   "retrieved_utc": "2026-11-18T16:52:01Z",
+   "last_check_utc": "2026-12-18T10:34:33Z",
+   "status": "обновлён",
+   "sha256": "6459c551b25aa7d201105c54338cbc8005988bcf89dbaffe208f949536065696",
+   "bytes": 11140,
+   "retrieved_utc": "2026-12-18T10:35:21Z",
    "etag": null,
-   "last_modified": "Wed, 18 Nov 2026 16:52:01 GMT"
+   "last_modified": "Fri, 18 Dec 2026 10:35:21 GMT"
   },
   "wdi_NY.GDP.MKTP.CD": {
    "title": "Всемирный банк WDI: ВВП, текущие цены (США$)",
@@ -306,15 +331,20 @@
      "retrieved_utc": "2026-11-18T16:55:38Z",
      "sha256": "025dee7ddd85c457b29811dad704d27c78e04889c6511d2478784ef4595f7151",
      "bytes": 10824
+    },
+    {
+     "retrieved_utc": "2026-12-18T10:36:18Z",
+     "sha256": "76ab290120cec33ee587c38d092121e0a5d7cc1aa726d0f69ea6fb2f2466e3ce",
+     "bytes": 10827
     }
    ],
-   "last_check_utc": "2026-12-17T10:58:37Z",
-   "status": "без изменений (тот же SHA-256)",
-   "sha256": "025dee7ddd85c457b29811dad704d27c78e04889c6511d2478784ef4595f7151",
-   "bytes": 10824,
-   "retrieved_utc": "2026-11-18T16:55:38Z",
+   "last_check_utc": "2026-12-18T10:35:21Z",
+   "status": "обновлён",
+   "sha256": "76ab290120cec33ee587c38d092121e0a5d7cc1aa726d0f69ea6fb2f2466e3ce",
+   "bytes": 10827,
+   "retrieved_utc": "2026-12-18T10:36:18Z",
    "etag": null,
-   "last_modified": "Wed, 18 Nov 2026 16:55:38 GMT"
+   "last_modified": "Fri, 18 Dec 2026 10:36:18 GMT"
   },
   "wdi_FP.CPI.TOTL.ZG": {
    "title": "Всемирный банк WDI: Инфляция, ИПЦ (% в год)",
@@ -323,16 +353,21 @@
      "retrieved_utc": "2026-11-18T16:56:52Z",
      "sha256": "9dd75bee73e31614031193ed398f7415ac39915fa9f19f9536a80a604b42a3fc",
      "bytes": 11878
+    },
+    {
+     "retrieved_utc": "2026-12-18T10:36:35Z",
+     "sha256": "a1787b2ce664b558dc27662571e2351f01823dcb20bbfcfba7e0a9fd714e8c91",
+     "bytes": 11878
     }
    ],
-   "last_check_utc": "2026-12-17T10:58:37Z",
-   "status": "без изменений (тот же SHA-256)",
-   "sha256": "9dd75bee73e31614031193ed398f7415ac39915fa9f19f9536a80a604b42a3fc",
+   "last_check_utc": "2026-12-18T10:36:18Z",
+   "status": "обновлён",
+   "sha256": "a1787b2ce664b558dc27662571e2351f01823dcb20bbfcfba7e0a9fd714e8c91",
    "bytes": 11878,
-   "retrieved_utc": "2026-11-18T16:56:52Z",
+   "retrieved_utc": "2026-12-18T10:36:35Z",
    "etag": null,
-   "last_modified": "Wed, 18 Nov 2026 16:56:52 GMT"
+   "last_modified": "Fri, 18 Dec 2026 10:36:35 GMT"
   }
  },
- "updated_utc": "2026-12-17T10:58:37Z"
+ "updated_utc": "2026-12-18T10:36:35Z"
 }
