@@ -47,13 +47,18 @@
      "retrieved_utc": "2026-12-22T11:36:28Z",
      "sha256": "8181eb8055616f0ba565d6d4fcccfcdb6eea4d4a6f922ffe47b6b3167bce53ff",
      "bytes": 3443590
+    },
+    {
+     "retrieved_utc": "2026-12-23T11:28:26Z",
+     "sha256": "26028c495b57baffe35c174cbb28b35f7aa5c3ac442f52f5dfd7e31923e61998",
+     "bytes": 3443542
     }
    ],
-   "last_check_utc": "2026-12-22T11:36:25Z",
+   "last_check_utc": "2026-12-23T11:28:23Z",
    "status": "обновлён",
-   "sha256": "8181eb8055616f0ba565d6d4fcccfcdb6eea4d4a6f922ffe47b6b3167bce53ff",
-   "bytes": 3443590,
-   "retrieved_utc": "2026-12-22T11:36:28Z",
+   "sha256": "26028c495b57baffe35c174cbb28b35f7aa5c3ac442f52f5dfd7e31923e61998",
+   "bytes": 3443542,
+   "retrieved_utc": "2026-12-23T11:28:26Z",
    "etag": null,
    "last_modified": null
   },
@@ -101,8 +106,8 @@
      "bytes": 925624
     }
    ],
-   "last_check_utc": "2026-12-22T11:36:28Z",
-   "status": "обновлён",
+   "last_check_utc": "2026-12-23T11:28:26Z",
+   "status": "без изменений (тот же SHA-256)",
    "sha256": "50d204a53945f87400c07015030e6efa92dc178d6861aaf946e72490e400cebf",
    "bytes": 925624,
    "retrieved_utc": "2026-12-22T11:36:29Z",
@@ -168,7 +173,7 @@
      "bytes": 26120713
     }
    ],
-   "last_check_utc": "2026-12-22T11:36:29Z",
+   "last_check_utc": "2026-12-23T11:28:28Z",
    "status": "без изменений (тот же SHA-256)",
    "sha256": "ff28f32a66263bf7631fed29f79f64ae555f6f69297affb557343715b9615270",
    "bytes": 26120713,
@@ -185,7 +190,7 @@
      "bytes": 15790880
     }
    ],
-   "last_check_utc": "2026-12-22T11:36:51Z",
+   "last_check_utc": "2026-12-23T11:28:49Z",
    "status": "без изменений (тот же SHA-256)",
    "sha256": "70e3424930418a1ae01b8a3101a549fdafc48fb5e84f25619ec1b95c5c466148",
    "bytes": 15790880,
@@ -275,13 +280,18 @@
      "retrieved_utc": "2026-12-22T11:37:12Z",
      "sha256": "9a7c9d268b7f090e3b7b4302ba39a87998541ef6cbe84385e317369a226b403c",
      "bytes": 8396103
+    },
+    {
+     "retrieved_utc": "2026-12-23T11:29:08Z",
+     "sha256": "2802e3198bdb38fbb7c58cc585d956ec449eeafb24c254b31a27d305f7278604",
+     "bytes": 8397049
     }
    ],
-   "last_check_utc": "2026-12-22T11:37:05Z",
+   "last_check_utc": "2026-12-23T11:29:01Z",
    "status": "обновлён",
-   "sha256": "9a7c9d268b7f090e3b7b4302ba39a87998541ef6cbe84385e317369a226b403c",
-   "bytes": 8396103,
-   "retrieved_utc": "2026-12-22T11:37:12Z",
+   "sha256": "2802e3198bdb38fbb7c58cc585d956ec449eeafb24c254b31a27d305f7278604",
+   "bytes": 8397049,
+   "retrieved_utc": "2026-12-23T11:29:08Z",
    "etag": null,
    "last_modified": null
   },
@@ -314,7 +324,7 @@
      "bytes": 23425467
     }
    ],
-   "last_check_utc": "2026-12-22T11:37:12Z",
+   "last_check_utc": "2026-12-23T11:29:08Z",
    "status": "без изменений (тот же SHA-256)",
    "sha256": "bd6724bf09a5c40a9a05e47ddd6b328bd6773caf7ca0dac38d07c22e50b4f99c",
    "bytes": 23425467,
@@ -336,7 +346,7 @@
      "bytes": 11140
     }
    ],
-   "last_check_utc": "2026-12-22T11:37:31Z",
+   "last_check_utc": "2026-12-23T11:29:27Z",
    "status": "без изменений (тот же SHA-256)",
    "sha256": "6459c551b25aa7d201105c54338cbc8005988bcf89dbaffe208f949536065696",
    "bytes": 11140,
@@ -358,7 +368,7 @@
      "bytes": 10827
     }
    ],
-   "last_check_utc": "2026-12-22T11:37:31Z",
+   "last_check_utc": "2026-12-23T11:29:27Z",
    "status": "без изменений (тот же SHA-256)",
    "sha256": "76ab290120cec33ee587c38d092121e0a5d7cc1aa726d0f69ea6fb2f2466e3ce",
    "bytes": 10827,
@@ -380,7 +390,7 @@
      "bytes": 11878
     }
    ],
-   "last_check_utc": "2026-12-22T11:37:32Z",
+   "last_check_utc": "2026-12-23T11:29:27Z",
    "status": "без изменений (тот же SHA-256)",
    "sha256": "a1787b2ce664b558dc27662571e2351f01823dcb20bbfcfba7e0a9fd714e8c91",
    "bytes": 11878,
@@ -389,5 +399,5 @@
    "last_modified": "Fri, 18 Dec 2026 10:36:35 GMT"
   }
  },
- "updated_utc": "2026-12-22T11:37:32Z"
+ "updated_utc": "2026-12-23T11:29:27Z"
 }
